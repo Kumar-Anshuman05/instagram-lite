@@ -5,3 +5,14 @@
 {"analyzed":3,"counts":{"abusive":0,"negative":1,"neutral":0,"positive":2},"level":"info","message":"Comments analyzed","postId":"6ab5353c82577d1f7afe194d","timestamp":"2026-11-12T10:08:44.819Z","userId":"6ab52eec82577d1f7afe1927"}
 {"commentId":"6af592f9fc750cc7f8de1c63","level":"info","message":"Comment created","postId":"6ab5353c82577d1f7afe194d","timestamp":"2026-11-12T10:20:41.576Z","userId":"6ab52eec82577d1f7afe1927"}
 {"analyzed":4,"counts":{"abusive":1,"negative":1,"neutral":0,"positive":2},"level":"info","message":"Comments analyzed","postId":"6ab5353c82577d1f7afe194d","timestamp":"2026-11-12T10:20:53.073Z","userId":"6ab52eec82577d1f7afe1927"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-11-20T04:55:47.299Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-11-20T04:55:47.314Z"}
+{"level":"warn","message":"Invalid or expired token","method":"GET","path":"/api/notifications","status":401,"timestamp":"2026-11-20T04:56:00.717Z"}
+{"level":"warn","message":"Invalid or expired token","method":"GET","path":"/api/notifications","status":401,"timestamp":"2026-11-20T04:56:00.728Z"}
+{"level":"warn","message":"Invalid or expired token","method":"GET","path":"/api/feed","status":401,"timestamp":"2026-11-20T04:56:00.766Z"}
+{"level":"warn","message":"Invalid or expired token","method":"GET","path":"/api/feed","status":401,"timestamp":"2026-11-20T04:56:00.771Z"}
+{"level":"warn","message":"Login failed: unknown username","timestamp":"2026-11-20T04:56:09.506Z","username":"dungal607"}
+{"level":"warn","message":"Invalid username or password","method":"POST","path":"/api/auth/login","status":401,"timestamp":"2026-11-20T04:56:09.508Z"}
+{"level":"info","message":"User registered","timestamp":"2026-11-20T04:57:08.662Z","userId":"6affd3240c8747daaa50faa7","username":"dungal607"}
+{"level":"info","message":"User logged in","timestamp":"2026-11-20T04:57:18.603Z","userId":"6affd3240c8747daaa50faa7","username":"dungal607"}
+{"level":"info","message":"Profile updated","timestamp":"2026-11-20T04:58:19.178Z","userId":"6affd3240c8747daaa50faa7"}
